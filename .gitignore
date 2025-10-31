@@ -1,0 +1,36 @@
+# Node packages
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Environment files (keep API keys private)
+.env
+.env.*
+.env.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Lockfiles (optional for clean installs)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Caches
+.next/cache/
+.cache/
